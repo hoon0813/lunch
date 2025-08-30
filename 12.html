@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>정현주사님이 오늘 땡기시는 점심은? </title>
+  <style>
+    body {
+      font-family: "Noto Sans KR", sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+      padding: 40px;
+    }
+    h1 { margin-bottom: 30px; }
+    button {
+      display: block;
+      width: 260px;
+      margin: 12px auto;
+      padding: 14px;
+      font-size: 18px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+      color: #fff;
+    }
+    button:hover { opacity: 0.85; }
+    .ramen { background: #ff9966; }
+    .tteok { background: #ff6666; }
+    .rice  { background: #3399ff; }
+    .ham { background: #66cc66; }
+    .don { background: #cc99ff; }
+    .sub { background: #555; font-size: 16px; width: 220px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h1>🍽 정현주사님이 오늘 땡기시는 점심은?</h1>
+  
+  <!-- 1단계 버튼 -->
+  <button class="ramen" onclick="toggleSub('ramenSub')">1. 면류 🍜</button>
+   <div id="ramenSub" class="hidden">
+    <button class="sub" onclick="location.href='https://blog.naver.com/hyun3_/223982427929'">큐슈울트라아멘</button>
+    <button class="sub" onclick="location.href='https://blog.naver.com/sosolife_review/223965281432'">다미관</button>
+    <button class="sub" onclick="location.href='https://blog.naver.com/angelyoom/223949013349'">1984그수육집칼국수</button>
+  </div>
+  <!-- 떡볶이 버튼 클릭 시 하위 메뉴 열림 -->
+  <button class="tteok" onclick="toggleSub('tteokSub')">2. 떡볶이 🌶</button>
+  <div id="tteokSub" class="hidden">
+    <button class="sub" onclick="location.href='https://blog.naver.com/bokdunghee/223356784466'">동대문엽기떡볶이</button>
+    <button class="sub" onclick="location.href='https://blog.naver.com/velye/223954752587'">돼복정</button>
+  </div>
+  <button class="rice" onclick="toggleSub('riceSub')">3. 밥 🍚</button>
+   <div id="riceSub" class="hidden">
+    <button class="sub" onclick="location.href='https://blog.naver.com/gyullby/223982969749'">구이구이 생선구이</button>
+    <button class="sub" onclick="location.href='https://blog.naver.com/ioi7921/223971685658'">아비꼬</button>
+  </div>
+  <button class="ham" onclick="toggleSub('hamSub')">4. 햄버거 🍔</button>
+   <div id="hamSub" class="hidden">
+    <button class="sub" onclick="location.href='https://blog.naver.com/rlatkdal2001/223970449344'">버거리</button>
+    <button class="sub" onclick="location.href='https://blog.naver.com/workerp_/223830555844'">리라버거</button>
+    <button class="sub" onclick="location.href='https://blog.naver.com/sulaindental/223903626854'">몬스터바이트</button>
+  </div>
+  <button class="don" onclick="toggleSub('donSub')">5. 돈까스 🥩</button>
+   <div id="donSub" class="hidden">
+    <button class="sub" onclick="location.href=''">도톰미만잡</button>
+  </div>
+
+  <script>
+    function toggleSub(id) {
+      const el = document.getElementById(id);
+      el.classList.toggle("hidden");
+    }
+  </script>
+</body>
+</html>
